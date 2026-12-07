@@ -1,0 +1,27 @@
+algoritmo "Media_Da_Turma"
+var
+   quantidade, aluno: inteiro
+   nota, soma, media: real
+
+inicio
+   escreva("Informe a quantidade de alunos da turma: ")
+   leia(quantidade)
+
+   se quantidade > 0 entao
+      soma <- 0
+
+      para aluno de 1 ate quantidade faca
+         escreva("Informe a nota do aluno ", aluno, ": ")
+         leia(nota)
+
+         soma <- soma + nota
+      fimpara
+
+      media <- soma / quantidade
+
+      escreval("A media da turma e: ", media:5:2)
+   senao
+      escreval("A quantidade de alunos deve ser maior que zero.")
+   fimse
+
+fimalgoritmo
