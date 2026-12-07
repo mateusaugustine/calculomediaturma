@@ -1,12 +1,22 @@
-Cálculo da média de uma turma
-Análise do código original
-O código apresentado calcula corretamente a média de cinco alunos, mas exige uma variável e comandos de leitura específicos para cada nota.
+# Cálculo da média de uma turma
 
-Se a turma tivesse 100 alunos, seria necessário criar 100 variáveis e repetir os comandos de entrada para cada um. Isso deixaria o código extenso e dificultaria sua manutenção.
-Solução com estrutura de repetição
-Para resolver esse problema, utilizei a estrutura PARA...FAÇA. O programa solicita a quantidade de alunos e repete a leitura das notas conforme o número informado.
+Atividade do Fórum Avaliativo sobre estruturas de repetição.
 
-Uma única variável recebe cada nota, enquanto outra acumula a soma. Ao final, a soma é dividida pela quantidade de alunos.
+## Problema identificado
+
+O código original calcula a média de cinco alunos, mas utiliza uma variável e comandos de leitura específicos para cada nota.
+
+Se a turma tivesse 100 alunos, seria necessário criar 100 variáveis e repetir os comandos de entrada para cada um. Isso tornaria o código extenso e difícil de manter.
+
+## Solução proposta
+
+A solução utiliza a estrutura de repetição **PARA...FAÇA**. O programa recebe a quantidade de alunos e repete a leitura das notas conforme o número informado.
+
+A variável `nota` recebe uma nota por vez, enquanto `soma` acumula os valores. Ao final, o programa divide a soma pela quantidade de alunos e apresenta a média da turma.
+
+## Pseudocódigo
+
+```text
 algoritmo "Media_Da_Turma"
 var
    quantidade, aluno: inteiro
@@ -34,17 +44,30 @@ inicio
    fimse
 
 fimalgoritmo
+```
 
-Exemplo de funcionamento
-Para uma turma de cinco alunos, com as notas abaixo:
-Aluno	Nota
-1	7
-2	8
-3	6
-4	9
-5	10
+## Exemplo de funcionamento
 
+Considerando uma turma de cinco alunos com as seguintes notas:
 
-A soma será 40 e a média será 40 ÷ 5 = 8,00.
-Melhorias obtidas
-O algoritmo atende turmas de diferentes tamanhos sem precisar alterar os comandos. Também reduz a repetição de código e verifica se a quantidade de alunos é maior que zero, evitando uma divisão por zero.
+| Aluno | Nota |
+|---|---:|
+| 1 | 7 |
+| 2 | 8 |
+| 3 | 6 |
+| 4 | 9 |
+| 5 | 10 |
+
+O cálculo será:
+
+- Soma das notas = 7 + 8 + 6 + 9 + 10 = **40**
+- Média da turma = 40 ÷ 5 = **8,00**
+
+## Melhorias obtidas
+
+- Redução da repetição de comandos.
+- Reutilização de uma única variável para ler as notas.
+- Possibilidade de atender turmas de diferentes tamanhos sem alterar o código.
+- Verificação da quantidade de alunos para evitar divisão por zero.
+
+O programa considera que as notas informadas são válidas. A melhoria está na organização e na facilidade de ampliar a solução, pois a leitura de uma nota por aluno continua sendo necessária.
